@@ -1,0 +1,24 @@
+2026-04-08 19:42:45,926 | INFO | کاربر جدید ذخیره شد | user_id=2122696680 | is_member=False
+2026-04-08 19:44:13,657 | INFO | کاربر به‌روزرسانی شد | user_id=2122696680 | is_member=False
+2026-04-08 19:46:47,315 | INFO | کاربر جدید ذخیره شد | user_id=779311399 | is_member=False
+2026-04-08 20:03:09,015 | INFO | کاربر به‌روزرسانی شد | user_id=779311399 | is_member=False
+2026-04-08 20:03:35,663 | INFO | کاربر جدید ذخیره شد | user_id=1591640649 | is_member=False
+2026-04-08 20:22:18,948 | INFO | کاربر جدید ذخیره شد | user_id=213014113 | is_member=False
+2026-04-08 20:28:43,746 | INFO | کاربر به‌روزرسانی شد | user_id=213014113 | is_member=False
+2026-04-08 20:33:51,446 | ERROR | خطا در گرفتن وضعیت کاربر 123456789 | 'NoneType' object has no attribute 'request'
+Traceback (most recent call last):
+  File "/Users/sadeghrahimi/Desktop/bale-wordpress-bot/.venv/lib/python3.10/site-packages/bale/request/http.py", line 123, in request
+    async with self.__session.request(method=method, url=url, **kwargs) as original_response:
+AttributeError: 'NoneType' object has no attribute 'request'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/sadeghrahimi/Desktop/bale-wordpress-bot/trackers/membership_checker.py", line 135, in get_chat_member_status
+    member = await bot.get_chat_member(CHANNEL_ID, user_id)
+  File "/Users/sadeghrahimi/Desktop/bale-wordpress-bot/.venv/lib/python3.10/site-packages/bale/bot.py", line 1498, in get_chat_member
+    response = await self._http.get_chat_member(params=handle_request_param(dict(chat_id=str(chat_id), user_id=str(user_id))))
+  File "/Users/sadeghrahimi/Desktop/bale-wordpress-bot/.venv/lib/python3.10/site-packages/bale/request/http.py", line 157, in request
+    raise HTTPException(error)
+bale.error.HTTPException: 'NoneType' object has no attribute 'request'
+2026-04-08 20:33:51,451 | INFO | کاربر جدید ذخیره شد | user_id=123456789 | status=error | is_member=False
